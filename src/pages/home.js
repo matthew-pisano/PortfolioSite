@@ -19,14 +19,12 @@ export default function Home() {
         "Artificial Intelligence Alignment Researcher and Software Engineer",
         { backgroundColor: PageColor.SINGULARITY_BLUE },
         [],
-        (
-            <>
-                <GitLink href={"https://github.com/matthew-pisano/"}>GitHub</GitLink>
-                <TileLink href={Constants.cvUrl}>Curriculum Vitae</TileLink>
-                <WebLink href={"https://www.linkedin.com/in/matthew-pisano"}>LinkedIn</WebLink>
-                <WebLink href={"https://orcid.org/0009-0001-5714-3585"}>Orcid</WebLink>
-            </>
-        )
+        <>
+            <GitLink href={"https://github.com/matthew-pisano/"}>GitHub</GitLink>
+            <TileLink href={Constants.cvUrl}>Curriculum Vitae</TileLink>
+            <WebLink href={"https://www.linkedin.com/in/matthew-pisano"}>LinkedIn</WebLink>
+            <WebLink href={"https://orcid.org/0009-0001-5714-3585"}>Orcid</WebLink>
+        </>
     );
     return (
         <DefaultWrapper pageInfo={pageInfo}>
@@ -267,25 +265,6 @@ export default function Home() {
                 <p>
                     An image-based document encoder and decoder that stores text within an image using small amounts of
                     noise.
-                </p>
-            </Tile>
-
-            <Tile
-                tileInfo={
-                    new TileInfo({
-                        title: <>LLM Augmented Information Retrieval</>,
-                        tags: [TileTag.ACADEMIC, TileTag.AI, TileTag.PYTHON],
-                        links: (
-                            <>
-                                <GitLink href={"https://github.com/matthew-pisano/LLMRetrieval"}>LLM Retrieval</GitLink>
-                            </>
-                        )
-                    })
-                }>
-                <p>
-                    A Solr information retrieval system with the capabilities of a large language model. Uses a language
-                    model to improve retrieved results through query expansion, term re-weighting, and document
-                    re-ranking.
                 </p>
             </Tile>
 
