@@ -22,11 +22,9 @@ export default function SCP() {
         "",
         { backgroundColor: PageColor.FOUNDATION_RED },
         [TileTag.KETER, TileTag.RESEARCH, TileTag.AI],
-        (
-            <>
-                <TileLink href={"https://scp-wiki.wikidot.com/scp-redacted"}>██████ Entry</TileLink>
-            </>
-        )
+        <>
+            <TileLink href={"https://scp-wiki.wikidot.com/scp-redacted"}>██████ Entry</TileLink>
+        </>
     );
     return (
         <DefaultWrapper pageInfo={pageInfo}>

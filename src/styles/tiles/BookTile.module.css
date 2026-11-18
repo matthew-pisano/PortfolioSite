@@ -22,8 +22,8 @@
 
 .linedPaper {
     background-image:
-            linear-gradient(90deg, transparent 40px, #7ac3cf 40px, #7ac3cf 42px, transparent 42px),
-            linear-gradient(var(--theme-text) .1em, transparent .1em);
+        linear-gradient(90deg, transparent 40px, #7ac3cf 40px, #7ac3cf 42px, transparent 42px),
+        linear-gradient(var(--theme-text) 0.1em, transparent 0.1em);
     background-size: 100% 1.2em;
     padding-left: 50px;
 }

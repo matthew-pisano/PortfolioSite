@@ -1,4 +1,3 @@
-
 .cm-editor {
     margin-top: 80px;
     overflow: auto;
@@ -15,7 +14,8 @@
     min-height: 100px;
 }
 
-.cm-tooltip, .cm-tooltip-autocomplete {
+.cm-tooltip,
+.cm-tooltip-autocomplete {
     background-color: var(--theme-color-3-hover) !important;
 }
 

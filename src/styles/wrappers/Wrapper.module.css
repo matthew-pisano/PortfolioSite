@@ -58,19 +58,18 @@
 .titleCard h1 {
     margin: auto;
     width: 100%;
-    text-align: center
+    text-align: center;
 }
 
 .titleCard h3 {
     margin: auto;
     width: auto;
-    text-align: center
+    text-align: center;
 }
 
 .showOnMobile {
     display: none;
 }
-
 
 @media (width <= 600px) {
     .tileLayout {
@@ -90,5 +89,4 @@
         /* Overlap with closed sidebar on mobile */
         margin-left: -50px;
     }
-
 }

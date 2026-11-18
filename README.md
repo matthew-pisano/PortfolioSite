@@ -15,7 +15,7 @@ The explorer sidebar, located on the left hand side allows for the
 navigation of the pages within this site. Clicking on each of the files
 displays the page associated with that file. For example, selecting `home.html`,
 the homepage of the website. The names of the files as symbolic, as they are all
-built by *React.js* and JavaScript XML (JSX). Additionally, when a file or folder
+built by _React.js_ and JavaScript XML (JSX). Additionally, when a file or folder
 is selected, some additional information will be displayed on the blue command bar
 at the bottom of the page, such as the file size or the number of files in a folder.
 At the top of the explorer is the collapse button, which collapses th explorer to the

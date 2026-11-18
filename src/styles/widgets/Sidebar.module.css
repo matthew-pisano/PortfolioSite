@@ -1,4 +1,3 @@
-
 .openSidebar {
     width: 280px;
 }
@@ -67,17 +66,21 @@
     max-height: 25px;
 }
 
-.selectedSidebarLink, .selectedSidebarLink a {
+.selectedSidebarLink,
+.selectedSidebarLink a {
     background-color: var(--theme-color-2-selected) !important;
     color: var(--theme-text-hover) !important;
 }
 
-.sidebarFolderHeader:hover, .sidebarLink:hover, .sidebarLink:hover a {
+.sidebarFolderHeader:hover,
+.sidebarLink:hover,
+.sidebarLink:hover a {
     background-color: var(--theme-color-2-hover) !important;
     color: var(--theme-text-hover) !important;
 }
 
-.selectedSidebarLink:hover, .selectedSidebarLink:hover a {
+.selectedSidebarLink:hover,
+.selectedSidebarLink:hover a {
     background-color: var(--theme-color-2-selected) !important;
     color: var(--theme-text-hover) !important;
 }
@@ -142,7 +145,6 @@
     border-radius: 5px;
     white-space: nowrap;
 }
-
 
 @media (width <= 600px) {
     .sidebarTitle {

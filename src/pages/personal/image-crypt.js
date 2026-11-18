@@ -15,11 +15,9 @@ export default function ImageCrypt() {
         "An image-based document encoder",
         { backgroundColor: PageColor.SUDO_TEAL },
         [TileTag.PERSONAL, TileTag.CPP],
-        (
-            <>
-                <GitLink href={"https://github.com/matthew-pisano/ImageCrypt"}>ImageCrypt</GitLink>
-            </>
-        )
+        <>
+            <GitLink href={"https://github.com/matthew-pisano/ImageCrypt"}>ImageCrypt</GitLink>
+        </>
     );
     return (
         <DefaultWrapper pageInfo={pageInfo}>

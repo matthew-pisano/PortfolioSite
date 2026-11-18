@@ -17,12 +17,10 @@ export default function PredictChain() {
         "Empowering collaboration and data accessibility for AI in a decentralized blockchain-based marketplace",
         { backgroundColor: PageColor.URANIUM_GREEN },
         [TileTag.RESEARCH, TileTag.ACADEMIC, TileTag.AI, TileTag.PYTHON, TileTag.HACKATHON],
-        (
-            <>
-                <GitLink href={"https://github.com/predict-chain/predict-chain"}>PredictChain</GitLink>
-                <TileLink href={"https://arxiv.org/abs/2307.15168"}>Research Paper</TileLink>
-            </>
-        )
+        <>
+            <GitLink href={"https://github.com/predict-chain/predict-chain"}>PredictChain</GitLink>
+            <TileLink href={"https://arxiv.org/abs/2307.15168"}>Research Paper</TileLink>
+        </>
     );
     return (
         <DefaultWrapper pageInfo={pageInfo}>

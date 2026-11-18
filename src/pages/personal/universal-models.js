@@ -17,12 +17,10 @@ export default function UniversalModels() {
         "An adapter between Huggingface transformers and several different APIs",
         { backgroundColor: PageColor.SUDO_TEAL },
         [TileTag.PERSONAL, TileTag.AI, TileTag.PYTHON],
-        (
-            <>
-                <GitLink href={"https://github.com/matthew-pisano/UniversalModels"}>UniversalModels</GitLink>
-                <WebLink href={"https://pypi.org/project/universalmodels/"}>PyPi Project</WebLink>
-            </>
-        )
+        <>
+            <GitLink href={"https://github.com/matthew-pisano/UniversalModels"}>UniversalModels</GitLink>
+            <WebLink href={"https://pypi.org/project/universalmodels/"}>PyPi Project</WebLink>
+        </>
     );
     return (
         <DefaultWrapper pageInfo={pageInfo}>

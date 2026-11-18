@@ -16,14 +16,12 @@ export default function About() {
         "Extra information on me as a researcher, engineer, and person",
         { backgroundColor: PageColor.LONDON_GREY },
         [],
-        (
-            <>
-                <GitLink href={"https://github.com/matthew-pisano/"}>GitHub</GitLink>
-                <TileLink href={Constants.cvUrl}>Curriculum Vitae</TileLink>
-                <WebLink href={"https://www.linkedin.com/in/matthew-pisano"}>LinkedIn</WebLink>
-                <WebLink href={"https://orcid.org/0009-0001-5714-3585"}>Orcid</WebLink>
-            </>
-        )
+        <>
+            <GitLink href={"https://github.com/matthew-pisano/"}>GitHub</GitLink>
+            <TileLink href={Constants.cvUrl}>Curriculum Vitae</TileLink>
+            <WebLink href={"https://www.linkedin.com/in/matthew-pisano"}>LinkedIn</WebLink>
+            <WebLink href={"https://orcid.org/0009-0001-5714-3585"}>Orcid</WebLink>
+        </>
     );
 
     return (

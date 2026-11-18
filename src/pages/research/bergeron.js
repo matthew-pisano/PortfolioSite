@@ -17,12 +17,10 @@ export default function Bergeron() {
         "A conscience-based alignment framework",
         { backgroundColor: PageColor.URANIUM_GREEN },
         [TileTag.RESEARCH, TileTag.ACADEMIC, TileTag.AI, TileTag.ALIGNMENT, TileTag.PYTHON],
-        (
-            <>
-                <GitLink href={"https://github.com/matthew-pisano/Bergeron"}>Bergeron</GitLink>
-                <TileLink href={"https://arxiv.org/abs/2312.00029"}>Research Paper</TileLink>
-            </>
-        )
+        <>
+            <GitLink href={"https://github.com/matthew-pisano/Bergeron"}>Bergeron</GitLink>
+            <TileLink href={"https://arxiv.org/abs/2312.00029"}>Research Paper</TileLink>
+        </>
     );
     return (
         <DefaultWrapper pageInfo={pageInfo}>

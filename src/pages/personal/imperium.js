@@ -15,11 +15,9 @@ export default function Imperium() {
         "A historical grand strategy game for android devices",
         { backgroundColor: PageColor.SUDO_TEAL },
         [TileTag.PERSONAL, TileTag.JAVA, TileTag.ANDROID],
-        (
-            <>
-                <GitLink href={"https://github.com/matthew-pisano/Imperium"}>Imperium</GitLink>
-            </>
-        )
+        <>
+            <GitLink href={"https://github.com/matthew-pisano/Imperium"}>Imperium</GitLink>
+        </>
     );
 
     return (

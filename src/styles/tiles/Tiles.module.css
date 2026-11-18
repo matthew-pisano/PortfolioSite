@@ -42,7 +42,8 @@
     border-radius: 10px;
 }
 
-.displayTileContent, .displayContentTitle {
+.displayTileContent,
+.displayContentTitle {
     padding: 0 25px;
 }
 
@@ -67,7 +68,8 @@
     margin: auto;
 }
 
-.galleryTileContent, .textOnlyTileContent {
+.galleryTileContent,
+.textOnlyTileContent {
     width: 100%;
     margin-top: 10px;
 }

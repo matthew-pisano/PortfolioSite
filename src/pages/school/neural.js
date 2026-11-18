@@ -17,17 +17,15 @@ export default function Neural() {
         "A research project for comparing training methods of neural networks",
         { backgroundColor: PageColor.SEGFAULT_MOSS },
         [TileTag.RESEARCH, TileTag.ACADEMIC, TileTag.AI, TileTag.PYTHON],
-        (
-            <>
-                <GitLink href={"https://github.com/matthew-pisano/NuralPy"}>Neural</GitLink>
-                <TileLink
-                    href={
-                        "https://github.com/matthew-pisano/NuralPy/blob/master/Docs/NeuralNetworkAndDecisionTreeReport.pdf"
-                    }>
-                    Research Paper
-                </TileLink>
-            </>
-        )
+        <>
+            <GitLink href={"https://github.com/matthew-pisano/NuralPy"}>Neural</GitLink>
+            <TileLink
+                href={
+                    "https://github.com/matthew-pisano/NuralPy/blob/master/Docs/NeuralNetworkAndDecisionTreeReport.pdf"
+                }>
+                Research Paper
+            </TileLink>
+        </>
     );
     return (
         <DefaultWrapper pageInfo={pageInfo}>

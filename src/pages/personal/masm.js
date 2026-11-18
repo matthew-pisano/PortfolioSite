@@ -15,14 +15,10 @@ export default function Masm() {
         "A MIPS assembler and interpreter",
         { backgroundColor: PageColor.SUDO_TEAL },
         [TileTag.PERSONAL, TileTag.CPP, TileTag.ASSEMBLY, TileTag.PYTHON],
-        (
-            <>
-                <GitLink href={"https://github.com/matthew-pisano/masm"}>Masm</GitLink>
-                <DownloadLink href={"https://github.com/matthew-pisano/masm/releases/latest"}>
-                    Download Masm
-                </DownloadLink>
-            </>
-        )
+        <>
+            <GitLink href={"https://github.com/matthew-pisano/masm"}>Masm</GitLink>
+            <DownloadLink href={"https://github.com/matthew-pisano/masm/releases/latest"}>Download Masm</DownloadLink>
+        </>
     );
 
     return (

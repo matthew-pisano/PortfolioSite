@@ -17,14 +17,12 @@ export default function ChipFiring() {
         "A research project to examine patterns in chip firing games",
         { backgroundColor: PageColor.URANIUM_GREEN },
         [TileTag.RESEARCH, TileTag.ACADEMIC, TileTag.MATH, TileTag.PYTHON],
-        (
-            <>
-                <GitLink href={"https://github.com/matthew-pisano/ChipFiring"}>Chip Firing</GitLink>
-                <TileLink href={"https://www.sciencedirect.com/science/article/pii/S0024379525000771"}>
-                    Research Paper
-                </TileLink>
-            </>
-        )
+        <>
+            <GitLink href={"https://github.com/matthew-pisano/ChipFiring"}>Chip Firing</GitLink>
+            <TileLink href={"https://www.sciencedirect.com/science/article/pii/S0024379525000771"}>
+                Research Paper
+            </TileLink>
+        </>
     );
     return (
         <DefaultWrapper pageInfo={pageInfo}>

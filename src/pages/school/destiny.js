@@ -15,17 +15,13 @@ export default function Destiny() {
         "A cellular automata population growth simulator",
         { backgroundColor: PageColor.SEGFAULT_MOSS },
         [TileTag.ACADEMIC, TileTag.C, TileTag.CUDA, TileTag.COLLAB],
-        (
-            <>
-                <GitLink href={"https://github.com/matthew-pisano/ManifestDestiny"}>ManifestDestiny</GitLink>
-                <TileLink
-                    href={
-                        "https://github.com/matthew-pisano/ManifestDestiny/blob/master/docs/manifest-destiny-report.pdf"
-                    }>
-                    Research Paper
-                </TileLink>
-            </>
-        )
+        <>
+            <GitLink href={"https://github.com/matthew-pisano/ManifestDestiny"}>ManifestDestiny</GitLink>
+            <TileLink
+                href={"https://github.com/matthew-pisano/ManifestDestiny/blob/master/docs/manifest-destiny-report.pdf"}>
+                Research Paper
+            </TileLink>
+        </>
     );
     return (
         <DefaultWrapper pageInfo={pageInfo}>

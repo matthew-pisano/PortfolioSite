@@ -30,17 +30,15 @@ export default function ReadingList() {
         "A series of books that I have read and recommend",
         { backgroundColor: PageColor.SINGULARITY_BLUE },
         [],
-        (
-            <>
-                <SelfLink href={`#${sections.ai}`}>Artificial Intelligence</SelfLink>
-                <SelfLink href={`#${sections.cogSci}`}>Cognitive Science</SelfLink>
-                <SelfLink href={`#${sections.history}`}>History and Historical Fiction</SelfLink>
-                <SelfLink href={`#${sections.scifi}`}>Science Fiction</SelfLink>
-                <SelfLink href={`#${sections.physics}`}>Physics</SelfLink>
-                <SelfLink href={`#${sections.philosophy}`}>Philosophy</SelfLink>
-                <SelfLink href={`#${sections.futurism}`}>Futurism</SelfLink>
-            </>
-        )
+        <>
+            <SelfLink href={`#${sections.ai}`}>Artificial Intelligence</SelfLink>
+            <SelfLink href={`#${sections.cogSci}`}>Cognitive Science</SelfLink>
+            <SelfLink href={`#${sections.history}`}>History and Historical Fiction</SelfLink>
+            <SelfLink href={`#${sections.scifi}`}>Science Fiction</SelfLink>
+            <SelfLink href={`#${sections.physics}`}>Physics</SelfLink>
+            <SelfLink href={`#${sections.philosophy}`}>Philosophy</SelfLink>
+            <SelfLink href={`#${sections.futurism}`}>Futurism</SelfLink>
+        </>
     );
     return (
         <DefaultWrapper pageInfo={pageInfo}>

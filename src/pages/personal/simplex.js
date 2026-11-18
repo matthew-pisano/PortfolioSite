@@ -15,11 +15,9 @@ export default function Simplex() {
         "A math-oriented interpreted scripting language built in Java",
         { backgroundColor: PageColor.SUDO_TEAL },
         [TileTag.PERSONAL, TileTag.JAVA, TileTag.ANDROID],
-        (
-            <>
-                <GitLink href={"https://github.com/matthew-pisano/SimplexIDE"}>Simplex</GitLink>
-            </>
-        )
+        <>
+            <GitLink href={"https://github.com/matthew-pisano/SimplexIDE"}>Simplex</GitLink>
+        </>
     );
 
     return (
