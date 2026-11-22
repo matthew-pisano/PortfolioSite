@@ -4,7 +4,7 @@ import Link from "next/link";
 
 import { GitLink, WebLink } from "@/components/tiles/Links";
 import { TileTag } from "@/components/tiles/Tags";
-import { Tile } from "@/components/tiles/Tiles";
+import { GalleryTile, Tile } from "@/components/tiles/Tiles";
 import DefaultWrapper from "@/components/wrappers/DefaultWrapper";
 import { PageInfo, TileInfo } from "@/components/wrappers/Wrapper";
 import { PageColor } from "@/lib/util/themes";
@@ -23,7 +23,13 @@ export default function DrosophilaTorch() {
     );
     return (
         <DefaultWrapper pageInfo={pageInfo}>
-            <Tile tileInfo={new TileInfo({ title: <h2>Overview</h2> })}>
+            <Tile
+                tileInfo={
+                    new TileInfo({
+                        title: <h2>Overview</h2>,
+                        thumbnail: "/media/image/pages/drosophila-torch/connectome.png"
+                    })
+                }>
                 <p>
                     <code>drosophila_torch</code> builds and simulates a pure PyTorch model of the <i>Drosophila</i>{" "}
                     male central nervous system (MaleCNS) connectome. It utilizes the v1.0 connectome tables published
@@ -105,12 +111,43 @@ export default function DrosophilaTorch() {
                     Like perceptron-based networks, LIF networks are inactive until some initial charge is introduced.
                     Initially, I only added charge into the network through pulsing sensory neurons. This charge would
                     only propagate through a portion of the network before dissipating. I later abandoned this "cold
-                    start" approach in favor of randomly initializing neuron membrane voltages at the beginning of the
-                    simulation. This kept the simulation much more active and allowed sensory input tp propagate
-                    further. After execution, the state of the network can be saved to a PyTorch tensor and a graph of
-                    neuron activations is shown.
+                    start" approach in favor of randomly initializing neuron membrane voltages (between the result and
+                    activation thresholds) at the beginning of the simulation. This kept the simulation much more active
+                    and allowed sensory input tp propagate further. After execution, the state of the network can be
+                    saved to a PyTorch tensor and a graph of neuron activations is shown.
+                </p>
+                <p>
+                    This simulation has the option to automatically send input voltage into the network's sensory
+                    neurons. This gives the initial charge that the network needs to become active, which is most
+                    notably shown by the firing rates within the central brain and motor neuron regions.
                 </p>
             </Tile>
+            <GalleryTile
+                tileInfo={
+                    new TileInfo({
+                        title: <h2>Simulation Example</h2>,
+                        thumbnail: "/media/image/pages/drosophila-torch/stimulaion.png"
+                    })
+                }>
+                <p>
+                    The above shows the simulation results for a 50ms simulation of the connectome. Here, The average
+                    voltage of the network was initialized between -55mv and -70mv (the activation threshold and rest
+                    potential, respectively). At <i>t=0</i>, the optical and sensory neurons were pulsed with 5mv at a
+                    rate of 100Hz, persisting until <i>t=30</i>. This is representative of a real organism receiving
+                    substantial and sustained visual and tactile stimuli.
+                </p>
+                <p>
+                    As the sensory neurons were stimulated, we can see the overall activity of the network growing and
+                    remaining high, even after the stimulation has ended. We can see activity in the the optic lobes and
+                    sensory neurons corresponding to the external stimulation. During stimulation, signals also
+                    propagate to the motor neurons and the ventral nerve cord. If this were to occur within a complete
+                    fly, we would observe sporadic movements within the wings and legs. We can also see that activity in
+                    the central brain remains high, even after external stimulation is taken away. Due to the highly
+                    connected nature of the central brain, internal signals are able to feed back into each other
+                    without significantly dissipating. In other simulations, activity continues long after the
+                    stimulation is removed.
+                </p>
+            </GalleryTile>
         </DefaultWrapper>
     );
 }
