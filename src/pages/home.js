@@ -199,6 +199,31 @@ export default function Home() {
             <Tile
                 tileInfo={
                     new TileInfo({
+                        title: <>Drosophila Torch</>,
+                        thumbnail: "/media/image/pages/drosophila-torch/connectome.png",
+                        tags: [TileTag.PERSONAL, TileTag.AI, TileTag.PYTHON],
+                        links: (
+                            <>
+                                <GitLink href={"https://github.com/matthew-pisano/drosophila-torch"}>
+                                    drosophila-torch
+                                </GitLink>
+                            </>
+                        ),
+                        titleLink: "personal/drosophila-torch"
+                    })
+                }>
+                <p>
+                    <code>drosophila_torch</code> builds and simulates a pure PyTorch model of the <i>Drosophila</i>{" "}
+                    male central nervous system (MaleCNS) connectome. It utilizes the v1.0 connectome tables published
+                    by Janelia, converts neuron annotations, neurotransmitter identities, connections, and soma
+                    locations into tensors, and uses those tensors to run a leaky integrate-and-fire (LIF) network
+                    simulation. The model also supports local spike-timing-dependent synaptic weight updates (STDP).
+                </p>
+            </Tile>
+
+            <Tile
+                tileInfo={
+                    new TileInfo({
                         title: <>Universal Models</>,
                         tags: [TileTag.PERSONAL, TileTag.AI, TileTag.PYTHON],
                         links: (
@@ -265,26 +290,6 @@ export default function Home() {
                 <p>
                     An image-based document encoder and decoder that stores text within an image using small amounts of
                     noise.
-                </p>
-            </Tile>
-
-            <Tile
-                tileInfo={
-                    new TileInfo({
-                        title: <>Mathesis</>,
-                        thumbnail: "/assets/mathesis.png",
-                        tags: [TileTag.RESEARCH, TileTag.ACADEMIC, TileTag.AI, TileTag.PYTHON],
-                        links: (
-                            <>
-                                <GitLink href={"https://github.com/GPT-Pedagogy/GPT-Pedagogy"}>Mathesis</GitLink>
-                            </>
-                        )
-                    })
-                }>
-                <p>
-                    Research into the creation of a fine-tuned GPT-3 teaching assistant that will enable the transparent
-                    use of the technology between instructor and student to create a more active and participatory
-                    learning environment.
                 </p>
             </Tile>
 
