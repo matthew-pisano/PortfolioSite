@@ -57,45 +57,47 @@ export default function DrosophilaTorch() {
             </Tile>
             <Tile tileInfo={new TileInfo({ title: <h2>Modeling and Implementation</h2> })}>
                 <p>
-                    While the connectome data offers a wealth of information on the structure of a <i>Drosophila</i>
+                    While the connectome data offers a wealth of information on the structure of a <i>Drosophila</i>{" "}
                     brain, it does not provide any information as to how it may be implemented. In order to see the
                     brain in action, it must be implemented through some type of artificial neural network (ANN). This
-                    is the majority of what this project accomplishes.
+                    implementation is the majority of what this project accomplishes.
                 </p>
                 <p>
-                    One may assume that the most straightforward implementation would be through regular perceptron-like
-                    artificial neurons, like any other deep neural network. There are a few issues with this, however.
-                    Primarily, real neural connectomes are highly interconnected without the neat layer-ordering found
-                    in traditional DNNs. Here, there is no clean hierarchy of input neurons, hidden layers, and output
-                    neurons. Attempting to teach such a network with backpropagation would not be possible as there is
-                    no clear structure as to the path gradients would need to flow.
+                    One may assume that the most straightforward implementation would be through regular,
+                    perceptron-like artificial neurons, like any other deep neural network. There are a few issues with
+                    this, however. Primarily, real neural connectomes are highly interconnected without the neat
+                    layer-ordering found in traditional DNNs. Here, there is no clean hierarchy of input neurons, hidden
+                    layers, and output neurons. Attempting to teach such a network with backpropagation would not be
+                    possible as there is no clear linear path for gradients to propagate through.
                 </p>
                 <p>
                     Another reason to avoid a naive implementation was that I wanted to integrate an element of
                     biological plausibility into my model. Perceptron-like neurons only bear a passing resemblance to
-                    biological neurons. While both fire based on a non-linear function of their inputs, this is where
-                    the similarities end. These kinds of artificial neurons fire instantly without any refractory
-                    period. the whole network effectively operates on one timestep per layer and is stateless between
-                    inferences. Real neurons cannot exist in this simplified world. Time is continuous and the ions
-                    coming from incoming synapses do not arrive all at once. Additionally, neurons leak out these ions
-                    over time. The firing process is also not instant, taking time to propagate signals from presynaptic
-                    dendrites to the axon terminals. I wanted this implementation to take these biological factors into
-                    account.
+                    biological neurons. While both fire based on a non-linear function of their inputs, there are few
+                    similarities beyond this high-level view. Perceptron-like artificial neurons fire instantly without
+                    any refractory period. The whole network effectively operates on one timestep per layer and is
+                    stateless between inferences. Real neurons cannot exist in this simplified world. Time is continuous
+                    and the ions coming from incoming synapses do not arrive all at once. Additionally, biological
+                    neurons leak out these ions over time. The firing process is also not instant, taking time to
+                    propagate signals from presynaptic dendrites to the axon terminals of the postsynaptic neuron. I
+                    wanted this implementation to take these biological factors into account.
                 </p>
                 <p>
-                    There are many other artificial neuron implementations, other the perceptron. When planning my
+                    There are many other artificial neuron implementations other the perceptron. When planning my
                     implementation, I considered using the Hodgkin-Huxley or Izhikevich models initially, but decided
-                    against it due to their complexity and complex learning schemes. Instead, I settled on leaky
-                    integrate-and-fire (LIF) neurons for their balance between simplicity and biological plausibility.
-                    These neurons work by modeling how charge accumulates and dissipates in neurons over time. They are
-                    "leaky" since this charge dissipates from a neuron over time, even without firing. This
-                    implementation follows both Dale's principle and use Hebbian learning. In other words, each neuron
-                    delivers only excitatory or inhibitory signals and the connections used to transmit those signals
-                    strengthen or weaken based on activation. To learn, the network uses spike-timing-dependent
-                    plasticity. When the presynaptic neuron fires before the postsynaptic neuron, the connection
-                    strengthens. When the postsynaptic neuron fires first, the connection weakens. This reinforces or
-                    diminishes a directional activation dependency between two different neurons, allowing the network
-                    to learn.
+                    against them due to their complexity in inference and in learning methods. Instead, I settled on
+                    leaky integrate-and-fire (LIF) neurons for their balance between simplicity and biological
+                    plausibility. These neurons work by modeling how charge accumulates and dissipates in neurons over
+                    time. They are "leaky" since this charge dissipates from a neuron over time, even without firing.
+                    This implementation follows both Dale's principle and uses Hebbian learning. In other words, each
+                    neuron delivers only excitatory or inhibitory signals and the connections used to transmit those
+                    signals strengthen or weaken based on activation.
+                </p>
+                <p>
+                    To learn, the network uses spike-timing-dependent plasticity (STDP). When the presynaptic neuron
+                    fires before the postsynaptic neuron, the connection strengthens. When the postsynaptic neuron fires
+                    first, the connection weakens. This reinforces or diminishes a directional activation dependency
+                    between two different neurons, allowing the network to learn.
                 </p>
             </Tile>
             <Tile tileInfo={new TileInfo({ title: <h2>Simulation Details</h2> })}>
@@ -104,17 +106,18 @@ export default function DrosophilaTorch() {
                     millisecond. This is long enough to allow for simulations to progress quickly, but short enough to
                     realistically model the delays across the synaptic gap and within the neurons themselves. The charge
                     leakage from each neuron is also parameterized, with the values I chose generally falling within
-                    plausible ranges for <i>Drosophila</i> or insects more generally when fruit fly-specific data was
+                    plausible ranges for <i>Drosophila</i>, or insects more generally when fruit fly-specific data was
                     unavailable.
                 </p>
                 <p>
-                    Like perceptron-based networks, LIF networks are inactive until some initial charge is introduced.
+                    Like perceptron-based networks, LIF networks are inactive until some initial signal is introduced.
                     Initially, I only added charge into the network through pulsing sensory neurons. This charge would
                     only propagate through a portion of the network before dissipating. I later abandoned this "cold
-                    start" approach in favor of randomly initializing neuron membrane voltages (between the result and
-                    activation thresholds) at the beginning of the simulation. This kept the simulation much more active
-                    and allowed sensory input tp propagate further. After execution, the state of the network can be
-                    saved to a PyTorch tensor and a graph of neuron activations is shown.
+                    start" approach in favor of randomly initializing neuron membrane voltages (between the rest
+                    potential and activation threshold) at the beginning of the simulation. This kept the simulation
+                    much more active and allowed sensory input tp propagate further into the network. After execution,
+                    the state of the network can be saved to a PyTorch tensor and a graph of neuron activations is
+                    shown.
                 </p>
                 <p>
                     This simulation has the option to automatically send input voltage into the network's sensory
@@ -130,7 +133,7 @@ export default function DrosophilaTorch() {
                     })
                 }>
                 <p>
-                    The above shows the simulation results for a 50ms simulation of the connectome. Here, The average
+                    The above shows the simulation results for a 50ms simulation of the connectome. Here, the average
                     voltage of the network was initialized between -55mv and -70mv (the activation threshold and rest
                     potential, respectively). At <i>t=0</i>, the optical and sensory neurons were pulsed with 5mv at a
                     rate of 100Hz, persisting until <i>t=30</i>. This is representative of a real organism receiving
@@ -141,11 +144,11 @@ export default function DrosophilaTorch() {
                     remaining high, even after the stimulation has ended. We can see activity in the the optic lobes and
                     sensory neurons corresponding to the external stimulation. During stimulation, signals also
                     propagate to the motor neurons and the ventral nerve cord. If this were to occur within a complete
-                    fly, we would observe sporadic movements within the wings and legs. We can also see that activity in
-                    the central brain remains high, even after external stimulation is taken away. Due to the highly
-                    connected nature of the central brain, internal signals are able to feed back into each other
-                    without significantly dissipating. In other simulations, activity continues long after the
-                    stimulation is removed.
+                    fly, we would observe sporadic movements within the wings, legs, and head. We can also see that
+                    activity in the central brain remains high, even after external stimulation is taken away. Due to
+                    the highly connected nature of the central brain, internal signals are able to feed back into each
+                    other without significantly dissipating. In longer-run simulations, activity continues long after
+                    the stimulation is removed.
                 </p>
             </GalleryTile>
         </DefaultWrapper>
