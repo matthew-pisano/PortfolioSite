@@ -175,6 +175,29 @@ export default function Home() {
             <Tile
                 tileInfo={
                     new TileInfo({
+                        title: <>PyCompile</>,
+                        thumbnail: "/media/image/pages/pycompile/pycompile.png",
+                        tags: [TileTag.PERSONAL, TileTag.CPP, TileTag.PYTHON],
+                        links: (
+                            <>
+                                <GitLink href={"https://github.com/matthew-pisano/pycompile"}>PyCompile</GitLink>
+                            </>
+                        ),
+                        titleLink: "personal/pycompile"
+                    })
+                }>
+                <p>
+                    <i>PyCompile</i> is an MLIR-based compiler for standard Python code. It accepts unmodified Python
+                    files and compiles them directly into a system executable instead of executing them through an
+                    interpreter. This results in faster execution and enables compile-time optimizations. Importantly,
+                    this does not require a Python domain-specific language (DSL). PyCompile compiles a subset of
+                    standard Python into an executable.
+                </p>
+            </Tile>
+
+            <Tile
+                tileInfo={
+                    new TileInfo({
                         title: <>Masm</>,
                         thumbnail: "/media/image/pages/masm/assembly.png",
                         tags: [TileTag.PERSONAL, TileTag.CPP, TileTag.ASSEMBLY, TileTag.PYTHON],
