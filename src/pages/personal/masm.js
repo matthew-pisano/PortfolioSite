@@ -17,7 +17,7 @@ export default function Masm() {
         [TileTag.PERSONAL, TileTag.CPP, TileTag.ASSEMBLY, TileTag.PYTHON],
         <>
             <GitLink href={"https://github.com/matthew-pisano/masm"}>Masm</GitLink>
-            <DownloadLink href={"https://github.com/matthew-pisano/masm/releases/latest"}>Download Masm</DownloadLink>
+            <DownloadLink href={"https://github.com/matthew-pisano/masm/releases/latest"}>Download</DownloadLink>
         </>
     );
 
